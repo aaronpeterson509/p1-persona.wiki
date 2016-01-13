@@ -1,0 +1,14 @@
+1. Sleepy
+2. Student
+3. Dada
+4. Son
+5. Brother
+6. Contained
+7. Creative
+8. Curious
+9. Time-Crunched
+10. Delusional
+11. Excited
+12. Hopeful
+13. Passionate
+14. Driven
