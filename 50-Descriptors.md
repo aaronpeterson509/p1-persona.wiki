@@ -1,6 +1,6 @@
-1. Learner
+1. Fiance
 2. Student
-3. Da-da
+3. New Daddy
 4. Son
 5. Brother
 6. Contained
@@ -32,7 +32,7 @@
 32. Trustworthy
 33. Perfectionist
 34. Self-Conscious
-35. Fiance
+35. Learner
 36. Prideful
 37. Artistic
 38. Self-Critic
